@@ -179,43 +179,37 @@ MediCare360 uses healthcare-related datasets as reference material for education
 
 The datasets support reference-based features. They are not intended to diagnose medical conditions or replace professional medical advice.
 
-## Application Screenshots
+## ## Application Screenshots
 
-Add screenshots of your running application in the `uploads/` directory and update the image paths below.
+### 1. User Registration
+![Registration Page](uploads/Register.png)
 
-### Login and Registration
+### 2. User Login
+![Login Page](uploads/Login.png)
 
-![Login Page](uploads/02-login.png)
+### 3. Personal Health Dashboard
+![Dashboard](uploads/Dashboard.png)
 
-![Registration Page](uploads/01-registration.png)
+### 4. Personal Health Profile
+![Health Profile](uploads/Profile.png)
 
-### Dashboard
+### 5. Vital Sign Monitoring
+![Health Tracking](uploads/Health%20Tracking.png)
 
-![Dashboard](uploads/03-dashboard.png)
+### 6. Medication Manager
+![Medications](uploads/Medications.png)
 
-### Personal Health Profile
+### 7. Nutrition Explorer
+![Nutrition Explorer](uploads/Nutrition.png)
 
-![Personal Health Profile](uploads/04-profile.png)
+### 8. Sleep Tracker
+![Sleep Schedule](uploads/Sleep%20Schedule.png)
 
-### Vital Sign Monitoring
+### 9. Water Intake Tracker
+![Water Intake](uploads/Water%20Intake.png)
 
-![Vital Sign Monitoring](uploads/05-vital-monitoring.png)
-
-### Medication Manager
-
-![Medication Manager](uploads/07-medication-manager.png)
-
-### Nutrition Explorer
-
-![Nutrition Explorer](uploads/08-nutrition-explorer.png)
-
-### Sleep Tracker
-
-![Sleep Tracker](uploads/09-sleep-tracker.png)
-
-### Water Intake Tracker
-
-![Water Intake Tracker](uploads/10-water-tracker.png)
+### 10. Health Reports
+![Reports](uploads/Reports.png)
 
 ## Future Enhancements
 

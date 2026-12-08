@@ -1,0 +1,40 @@
+MediCare360 2.1 — UPDATE INSTRUCTIONS
+
+IMPORTANT: This update is packaged with the same top-level folder name: MediCare360.
+
+SAFE REPLACEMENT
+1. Stop both running terminals (backend and frontend).
+2. Make a backup copy of your existing D:\Projects\MediCare360\backend\medicare360.db.
+3. Extract this ZIP into D:\Projects (NOT inside the existing MediCare360 folder).
+4. When Windows asks whether to replace matching files/folders, choose "Replace the files in the destination".
+5. Do not delete your existing MediCare360 folder. The ZIP intentionally does not contain medicare360.db, your .venv, or node_modules, so those remain in place when you merge/overwrite the files.
+
+START BACKEND (PowerShell terminal 1)
+cd D:\Projects\MediCare360\backend
+.\venv\Scripts\Activate.ps1
+pip install -r ..\requirements.txt
+python -m uvicorn routers.main:app --reload
+
+START FRONTEND (PowerShell terminal 2)
+cd D:\Projects\MediCare360\frontend
+npm install
+npm run dev
+
+Open: http://localhost:5173
+Backend docs: http://127.0.0.1:8000/docs
+
+WHAT CHANGED
+- Profile dropdown with My Profile and Logout actions.
+- Vital readings include trend charts and per-reading educational interpretation.
+- Blood pressure accepts systolic and diastolic values separately.
+- Blood glucose readings record fasting / 2-hour-after-meal / random context.
+- Nutrition suggestions use the signed-in user's saved profile and the included Indian food dataset.
+- Sleep tracking compares the user's recent average with age-based general sleep-duration guidance.
+- Daily water tracker saves each user's daily count and chosen goal in the database.
+- Existing medication manager and account-scoped personal records are retained.
+
+DATABASE
+On first backend startup, additive SQLite migrations add the new reading fields. Existing profiles, medication records, users and readings are not intentionally deleted. Water tracking is stored separately by account and date. Keep your database backup.
+
+HEALTH NOTICE
+MediCare360 is an educational tracking project, not a medical device. Reference ranges and food/sleep suggestions are general information, not diagnosis or treatment. Do not start, stop, or change medication or a prescribed diet based on this app. Seek professional advice for concerning readings.
